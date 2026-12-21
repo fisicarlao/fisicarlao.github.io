@@ -33,7 +33,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: https://fisicarlao.github.io/fisicarlao/
+      url: https://fisicarlao.github.io/
     steps:
       - uses: actions/checkout@v4
         with:
@@ -106,7 +106,7 @@ jobs:
           JOB: ${{ job.status }}
         run: |
           if [ "$MUDOU" = "true" ] && [ "$DEPLOY" = "success" ]; then
-            MSG="✅ Publicado! A nova versão já está em https://fisicarlao.github.io/fisicarlao/ — se o app estiver aberto, feche e abra de novo para atualizar."
+            MSG="✅ Publicado! A nova versão já está em https://fisicarlao.github.io/ — se o app estiver aberto, feche e abra de novo para atualizar."
           elif [ "$MUDOU" = "true" ]; then
             MSG="⚠️ A mudança foi salva, mas a publicação falhou. Nada mudou para os alunos ainda. Responda aqui 'tente publicar de novo' ou chame o Carlos."
           elif [ "$JOB" != "success" ]; then
