@@ -68,7 +68,7 @@ jobs:
           if [ -z "$BRANCH" ] || ! git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
             echo "mudou=false" >> "$GITHUB_OUTPUT"; exit 0
           fi
-          git fetch origin main "$BRANCH"
+          git fetch origin "+refs/heads/main:refs/remotes/origin/main" "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
           if git diff --quiet origin/main "origin/$BRANCH" -- www; then
             echo "mudou=false" >> "$GITHUB_OUTPUT"
           else
