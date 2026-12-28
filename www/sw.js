@@ -1,7 +1,7 @@
 // FisiCarlão — service worker. Ao mudar qualquer arquivo de www/, aumente a VERSAO.
-const VERSAO = "fisicarlao-v17";
+const VERSAO = "fisicarlao-v18";
 const ARQUIVOS = [
-  "./", "./index.html", "./data.js", "./katex.min.js", "./manifest.webmanifest",
+  "./", "./index.html", "./data.js", "./novidades.js", "./katex.min.js", "./manifest.webmanifest",
   "./fonts/fonts.css", "./fonts/BricolageGrotesque-0.woff2", "./fonts/JetBrainsMono-1.woff2", "./fonts/PlusJakartaSans-2.woff2",
   "./img/logo-carlao.png", "./img/logo-carlao-branca.png",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-512.png",

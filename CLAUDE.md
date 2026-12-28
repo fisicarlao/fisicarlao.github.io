@@ -14,6 +14,7 @@ App Android de fórmulas de física para alunos do ensino médio, feito pelo Car
 ## Estrutura
 - `www/index.html` — o app inteiro (HTML/CSS/JS sem framework). Telas: Fórmulas (abas por área + busca), detalhe da fórmula, Favoritas (localStorage), Aulas.
 - `www/data.js` — TODO o conteúdo: `AREAS`, `TOPICS` (com a aula paga de cada assunto: título, itens, preço) e `F` (fórmulas em LaTeX, renderizadas com KaTeX em MathML).
+- `www/novidades.js` — aba Novidades: `VIDEO` (vídeo grátis do topo) e `NOVIDADES` (avisos, o mais recente primeiro). Todo aviso ou vídeo novo precisa de um `id` inédito: é ele que acende a bolinha vermelha na aba. O que o aluno já viu fica no localStorage `fisi-novidades`.
 - `www/katex.min.js` — KaTeX 0.16.9 local (app funciona offline).
 - Capacitor 6.2.0 (`capacitor.config.json`, appId `br.com.fisicarlao.app`), projeto nativo em `android/`.
 - `node_modules/@capacitor/android` já está incluído (não precisa `npm install` para compilar; para `npx cap sync` precisa).
