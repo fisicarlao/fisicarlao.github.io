@@ -11,5 +11,5 @@ window.NOVIDADES = [
 // EXTRAS: arquivos grátis para baixar, no fim da aba Novidades. Item sem "arquivo" não aparece para o aluno.
 // A imagem fica em www/extras/ (PNG, 512 x 512, fundo transparente) e entra na lista ARQUIVOS do sw.js.
 window.EXTRAS = [
-  {id:"figurinha-carlao-chegou", titulo:"Figurinha “Ô Ô Ô, o Carlão chegou!”", arquivo:null}
+  {id:"figurinha-carlao-chegou", titulo:"Figurinha “Ô Ô Ô, o Carlão chegou!”", arquivo:"extras/figurinha-carlao-chegou.png"}
 ];

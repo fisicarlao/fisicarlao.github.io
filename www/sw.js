@@ -5,7 +5,8 @@ const ARQUIVOS = [
   "./fonts/fonts.css", "./fonts/BricolageGrotesque-0.woff2", "./fonts/JetBrainsMono-1.woff2", "./fonts/PlusJakartaSans-2.woff2",
   "./img/logo-carlao.png", "./img/logo-carlao-branca.png",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-512.png",
-  "./icons/apple-touch-icon.png", "./icons/favicon-32.png"
+  "./icons/apple-touch-icon.png", "./icons/favicon-32.png",
+  "./extras/figurinha-carlao-chegou.png"
 ];
 
 self.addEventListener("install", e => {
