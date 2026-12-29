@@ -356,7 +356,7 @@ function renderNovidades(){
     <section class="block" style="margin-top:12px"><h3>${esc(VIDEO.titulo)} ${novo(VIDEO.id)}</h3></section>` : "") +
     (EXTRAS.length ? `<section class="block"><h3>Extras <span class="tag free">Grátis</span></h3>${EXTRAS.map(x=>`<div class="extra"><img src="${esc(x.arquivo)}" alt="${esc(x.titulo)}" width="200" height="200">${novo(x.id)}<h4>${esc(x.titulo)}</h4>
       <a class="btn press" href="${esc(x.arquivo)}" download="${esc(x.id)}.png" data-extra="${esc(x.id)}">${IOS?"Salvar figurinha":"Baixar figurinha"}</a>
-      <p>${IOS?"Escolha “Salvar Imagem”. No WhatsApp, abra Figurinhas, toque em + e escolha a imagem.":"No WhatsApp, abra Figurinhas, toque em Criar e escolha a imagem."}</p></div>`).join("")}</section>` : "") +
+      <p>No WhatsApp: Figurinhas › ${IOS?"+":"Criar"}</p></div>`).join("")}</section>` : "") +
     (NOVIDADES.length ? `<div class="list" style="margin-top:20px">${NOVIDADES.map(n=>`<article class="news"><div class="em" aria-hidden="true">${esc(n.emoji||"📣")}</div><div><div class="meta">${novo(n.id)}<span>${dataBR(n.data)}</span></div><h3>${esc(n.titulo)}</h3><p>${esc(n.texto)}</p></div></article>`).join("")}</div>`
      : `<div class="empty" style="margin-top:20px">Nenhum aviso por enquanto.</div>`);
   if(IOS) EXTRAS.forEach(x=>{ if(!fotos[x.id]) fetch(x.arquivo).then(r=>r.ok?r.blob():null).then(b=>{ if(b) fotos[x.id]=new File([b],x.id+".png",{type:"image/png"}) }).catch(()=>{}); });
