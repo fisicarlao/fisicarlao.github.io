@@ -5,7 +5,7 @@
 window.VIDEO = {id:"video-notacao-cientifica", titulo:"Aula extra: Notação Científica", url:"https://www.youtube.com/live/iDTLC0HgGl4"};
 
 window.NOVIDADES = [
-  {id:"formulas-revisadas", data:"2026-12-28", emoji:"✅", titulo:"Fórmulas revisadas", texto:"Revisamos os textos, os exemplos e as dicas das fórmulas do app. Bons estudos!"}
+  {id:"formulas-revisadas", data:"2026-12-28", emoji:"✅", titulo:"Fala, meus queridos!", texto:"Fórmulas revisadas. Construiu a ideia?"}
 ];
 
 // EXTRAS: arquivos grátis para baixar, na aba Novidades, entre o vídeo e os avisos. Item sem "arquivo" não aparece para o aluno.
