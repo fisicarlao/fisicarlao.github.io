@@ -73,6 +73,8 @@ button{font:inherit;color:inherit}
 /* abas por área: pílulas coloridas */
 .chips{display:flex;gap:8px;margin:14px -16px 6px;padding:2px 16px 8px;overflow-x:auto;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
+/* com mouse não dá para arrastar a fila: mostra todos os assuntos, em mais de uma linha */
+@media (hover:hover) and (pointer:fine){.chips{flex-wrap:wrap;overflow:visible}}
 .chip{flex:none;border:2px solid var(--line);background:var(--surface);padding:8px 14px;border-radius:999px;cursor:pointer;font-weight:800;font-size:.9rem;white-space:nowrap;box-shadow:0 3px 0 var(--line)}
 .chip[aria-pressed="true"]{background:var(--c,var(--brand1));border-color:var(--c,var(--brand1));color:#140B00;box-shadow:0 3px 0 color-mix(in srgb,var(--c,var(--brand1)) 55%,#000)}
 
@@ -282,6 +284,9 @@ function renderList(){
   if(q) html += `<p class="count">${total} resultado${total===1?"":"s"} para “${esc(state.q)}”</p>`;
   html += total ? body : `<div class="empty"><b>🤔</b>Nada com “${esc(state.q)}”. Tenta outra palavra.</div>`;
   view.innerHTML = html;
+  // no celular a fila rola para o lado: deixa o assunto escolhido à vista
+  const fila = view.querySelector(".chips"), ativo = fila.querySelector('[aria-pressed="true"]');
+  if(ativo) fila.scrollLeft = ativo.offsetLeft - (fila.clientWidth - ativo.offsetWidth)/2;
   document.getElementById("busca").addEventListener("input", e=>{ state.q=e.target.value; const pos=e.target.selectionStart; renderList(); const nb=document.getElementById("busca"); nb.focus(); try{nb.setSelectionRange(pos,pos)}catch(_){} });
 }
 
