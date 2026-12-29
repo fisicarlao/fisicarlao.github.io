@@ -353,7 +353,7 @@ function renderNovidades(){
   const novo = id => novas.includes(id) ? '<span class="tag novo">Novo</span>' : "";
   view.innerHTML = `<h2 class="page-title">Novidades</h2>` +
     (VIDEO ? `<a class="capa press" href="${esc(VIDEO.url)}" target="_blank" rel="noopener" aria-label="Assistir no YouTube: ${esc(VIDEO.titulo)}"><b aria-hidden="true">▶</b></a>
-    <section class="block" style="margin-top:12px"><h3>${esc(VIDEO.titulo)}</h3><div class="meta" style="margin:0 2px"><span class="tag free">Grátis</span>${novo(VIDEO.id)}<span>Abre no YouTube</span></div></section>` : "") +
+    <section class="block" style="margin-top:12px"><h3>${esc(VIDEO.titulo)} ${novo(VIDEO.id)}</h3></section>` : "") +
     (NOVIDADES.length ? `<div class="list" style="margin-top:20px">${NOVIDADES.map(n=>`<article class="news"><div class="em" aria-hidden="true">${esc(n.emoji||"📣")}</div><div><div class="meta">${novo(n.id)}<span>${dataBR(n.data)}</span></div><h3>${esc(n.titulo)}</h3><p>${esc(n.texto)}</p></div></article>`).join("")}</div>`
      : `<div class="empty" style="margin-top:20px">Nenhum aviso por enquanto.</div>`) +
     (EXTRAS.length ? `<section class="block"><h3>Extras <span class="tag free">Grátis</span></h3>${EXTRAS.map(x=>`<div class="extra"><img src="${esc(x.arquivo)}" alt="${esc(x.titulo)}" width="200" height="200">${novo(x.id)}<h4>${esc(x.titulo)}</h4>
